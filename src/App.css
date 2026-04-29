@@ -13,15 +13,18 @@
 }
 
 #containerHeader{
-  height: 200px;
+  height: 130px;
   width: 100%;
   background-color: rgb(8, 8, 44);
   display: flex;
-  justify-content: center;
+  flex-direction: row;
+  justify-content: start;
   align-items: center;
+  padding: 10px;
+  padding-left: 20px;
 }
 
 h1{
-  font-size: 70px;
+  font-size: 4rem;
   color: #20B2AA;
 }
