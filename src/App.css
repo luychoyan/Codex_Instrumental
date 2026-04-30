@@ -8,23 +8,45 @@
   display: flex;
   flex-direction: column;
   height: 100vh;
-  width: 100%;
   background-color: rgb(7, 7, 27);
 }
 
 #containerHeader{
-  height: 130px;
-  width: 100%;
+  height: 7rem;
   background-color: rgb(8, 8, 44);
   display: flex;
-  flex-direction: row;
-  justify-content: start;
+  flex-direction: column;
+  justify-content: space-evenly;
   align-items: center;
-  padding: 10px;
-  padding-left: 20px;
+  padding: 0.5rem;
+}
+
+#containerIconTitulo{
+  display: flex;
+  flex-direction: row;
 }
 
 h1{
-  font-size: 4rem;
-  color: #20B2AA;
+  font-size: 2rem;
+  color: #2DD4BF;
+}
+
+#containerAbas{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  margin-top: 0.7rem;
+  width: 100%;
+  height: 30%;
+}
+
+.botaoNavegacao{
+ height: 2.5rem;
+ width: 6rem;
+ font-size: 0.9rem;
+ background-color: #2DD4BF;
+ color: aliceblue;
+ font-weight: 600;
+ border-radius: 15px;
 }
