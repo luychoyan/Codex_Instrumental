@@ -1,0 +1,16 @@
+
+
+#containerPrincipal{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 3rem;
+    width: 100%;
+    background-color: #fff;
+    margin: 1.3rem;
+    border-radius: 20px;
+}
+
+h2{
+    font-size: 1rem;
+}

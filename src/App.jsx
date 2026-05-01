@@ -4,6 +4,8 @@ import viteLogo from './assets/vite.svg'
 import heroImg from './assets/hero.png'
 import icon from "./assets/iconCirurgia.png"
 import './App.css'
+import InstrumentoCard from './components/instrumentoCard'
+import { instrumentosData } from './data/instrumentosData'
 
 function App() {
   
@@ -22,6 +24,17 @@ function App() {
           <button className='botaoNavegacao'>Preensão</button>
           <button className='botaoNavegacao'>Síntese</button>
         </div>
+      </div>
+
+      <div id='containerBody'>
+        {
+          instrumentosData.map((item) => (
+            <InstrumentoCard 
+              key={item.id}
+              instrumento={item}
+            />
+          ))
+        }
       </div>
     </div>
   )
